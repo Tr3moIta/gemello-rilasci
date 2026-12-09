@@ -1,6 +1,6 @@
 {
-  "version": "0.3.0",
+  "version": "0.4.0",
   "zip": "https://raw.githubusercontent.com/Tr3moIta/gemello-rilasci/main/Gemello.zip",
-  "sha256": "B19A40BEEE3F1A6EB52BFD4CA38763B73D7878D54A25AE8A1E0B3DF5707D3B9B",
-  "notes": "Novità della 0.3:\n- Rinomina in blocco (F9): nome a pezzi, data anche di scatto, anteprima, annulla.\n- Aggiornamento automatico."
+  "sha256": "319BC5A8837B408AAA5BBC6705BF411180F3D51F7CBCE9DC82AA73E25EEA08A4",
+  "notes": "Novità della 0.4:\n- Nuova icona.\n- Installer disponibile (GemelloSetup.zip nell'archivio gemello-rilasci)."
 }
