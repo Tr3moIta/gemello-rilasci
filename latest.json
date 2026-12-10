@@ -1,6 +1,6 @@
 {
-  "version": "0.5.0",
+  "version": "0.6.0",
   "zip": "https://raw.githubusercontent.com/Tr3moIta/gemello-rilasci/main/Gemello.zip",
-  "sha256": "D5E111A59F61BAACB6EE209052ED51A818005DBD0E5D58534D7D4708C3FC8F43",
-  "notes": "Novità della 0.5:\n- Il programma ora si chiama File manager.\n- Nuovi colori blu notte e arancio, nuova icona.\n- Collegamento a server FTP, FTPS e SFTP (pulsante \"Connetti FTP…\" o Ctrl+F)."
+  "sha256": "178B4A3A1F182CE1E860BDC835BAE60A49CD4386D9D6A91F33671C04359803AE",
+  "notes": "Novità della 0.6:\n- Pulizia PC: file temporanei, cache, cookie e cronologia dei browser, miniature, installer vecchi in Download.\n- Scegli tu cosa pulire e vedi prima quanto spazio liberi.\n- Pulsanti per gli strumenti di pulizia di Windows."
 }
