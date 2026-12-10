@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
+  "version": "0.5.0",
   "zip": "https://raw.githubusercontent.com/Tr3moIta/gemello-rilasci/main/Gemello.zip",
-  "sha256": "319BC5A8837B408AAA5BBC6705BF411180F3D51F7CBCE9DC82AA73E25EEA08A4",
-  "notes": "Novità della 0.4:\n- Nuova icona.\n- Installer disponibile (GemelloSetup.zip nell'archivio gemello-rilasci)."
+  "sha256": "D5E111A59F61BAACB6EE209052ED51A818005DBD0E5D58534D7D4708C3FC8F43",
+  "notes": "Novità della 0.5:\n- Il programma ora si chiama File manager.\n- Nuovi colori blu notte e arancio, nuova icona.\n- Collegamento a server FTP, FTPS e SFTP (pulsante \"Connetti FTP…\" o Ctrl+F)."
 }
