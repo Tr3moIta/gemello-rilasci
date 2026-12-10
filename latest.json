@@ -1,6 +1,6 @@
 {
-  "version": "0.6.0",
+  "version": "0.7.0",
   "zip": "https://raw.githubusercontent.com/Tr3moIta/gemello-rilasci/main/Gemello.zip",
-  "sha256": "178B4A3A1F182CE1E860BDC835BAE60A49CD4386D9D6A91F33671C04359803AE",
-  "notes": "Novità della 0.6:\n- Pulizia PC: file temporanei, cache, cookie e cronologia dei browser, miniature, installer vecchi in Download.\n- Scegli tu cosa pulire e vedi prima quanto spazio liberi.\n- Pulsanti per gli strumenti di pulizia di Windows."
+  "sha256": "896A55510D50EF5D8058CCD8634990B46ED4A7D210B166F91BDBAB67C0E767EE",
+  "notes": "Novità della 0.7:\n- Pulizia PC → \"Controlla il registro…\": trova le voci di programmi già tolti rimaste nell'elenco di Windows.\n- Le togli una alla volta; prima salva sempre un backup che puoi ripristinare."
 }
