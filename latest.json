@@ -1,6 +1,6 @@
 {
-  "version": "0.8.0",
+  "version": "0.8.1",
   "zip": "https://raw.githubusercontent.com/Tr3moIta/gemello-rilasci/main/Gemello.zip",
-  "sha256": "5F4FAD1819C52D437B83DAA890D062B91068B08669313CDFBE1378E529B8A632",
-  "notes": "Novità della 0.8:\n- \"Analisi cartelle…\" (Ctrl+T): albero delle cartelle con dimensioni e livelli di nidificazione.\n- Cartelle doppie: identiche, stessi file sistemati diversamente, stessa struttura.\n- Confronto tra due cartelle (Ctrl+K): cosa manca e cosa è diverso."
+  "sha256": "514566331DE77C2B2FB797CAE5CEBEE18AED0E29C9DB2242AB4F382F709DD28A",
+  "notes": "Novità della 0.8.1:\n- Tasto destro su file e cartelle: apri, rinomina, copia, sposta, Cestino, copia percorso.\n- Proprietà (anche Alt+Invio): la finestra di Windows, come in Esplora file."
 }
