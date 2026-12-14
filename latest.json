@@ -1,6 +1,6 @@
 {
-  "version": "0.8.1",
+  "version": "0.9.0",
   "zip": "https://raw.githubusercontent.com/Tr3moIta/gemello-rilasci/main/Gemello.zip",
-  "sha256": "514566331DE77C2B2FB797CAE5CEBEE18AED0E29C9DB2242AB4F382F709DD28A",
-  "notes": "Novità della 0.8.1:\n- Tasto destro su file e cartelle: apri, rinomina, copia, sposta, Cestino, copia percorso.\n- Proprietà (anche Alt+Invio): la finestra di Windows, come in Esplora file."
+  "sha256": "955E7176858BA2AC5BEF2259117B05E271ADF2A6E69B34C2584D0210993C3A56",
+  "notes": "Novità della 0.9:\n- File simili (dalla finestra Doppioni): foto ridimensionate, ricompresse, ruotate o poco ritagliate, con miniature.\n- Stesso brano in formati diversi (MP3, FLAC, M4A…), dai tag o dal nome e dalla durata."
 }
