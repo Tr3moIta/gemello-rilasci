@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "zip": "https://raw.githubusercontent.com/Tr3moIta/gemello-rilasci/main/Gemello.zip",
-  "sha256": "EE83C17E29F82178864C236BA43A180D5286068601DD49ACB1A4A01112E8962A",
-  "notes": "Novità della 1.0 (le funzioni base di Total Commander):\n- Tasti come Total Commander: Shift+F6 rinomina, F2 aggiorna, Ctrl+M rinomina in blocco, Ctrl+Shift+D doppioni, Ctrl+D preferiti. F1 = elenco tasti.\n- Alt+F7 Cerca: per nome, testo dentro i file, data, dimensione.\n- F3 Visualizza, F4 Modifica.\n- Zip: Invio lo apre come cartella, Alt+F5 comprime, Alt+F6 estrae.\n- Ctrl+C / Ctrl+X / Ctrl+V e trascinamento anche con Esplora file.\n- Ins, Spazio, +, -, * per contrassegnare; scrivi le prime lettere per andare a un file.\n- Indietro/Avanti (Alt+frecce), cartelle preferite (stella), riapre le cartelle dell'ultima volta.\n- Copie lunghe in sottofondo con il pulsante Annulla."
+  "sha256": "97B03C6DD05A01AFF3E3B5B5D95901F128763EA32344BC59374F4A786A221BAA",
+  "notes": "Novità della 1.1:\n- Archivi: oltre agli zip si aprono come cartelle e si estraggono anche RAR, 7z, tar, tar.gz, gz, bz2, xz.\n- Terminale: Ctrl+O apre la riga di comando sotto i pannelli. Prompt e PowerShell come amministratore da \"Terminale\".\n- Collegamento con l'app Claude per PC: \"?\" → \"Collega all'app Claude…\". Claude propone, tu confermi con Sì."
 }
