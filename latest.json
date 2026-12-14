@@ -1,6 +1,6 @@
 {
-  "version": "0.9.0",
+  "version": "1.0.0",
   "zip": "https://raw.githubusercontent.com/Tr3moIta/gemello-rilasci/main/Gemello.zip",
-  "sha256": "955E7176858BA2AC5BEF2259117B05E271ADF2A6E69B34C2584D0210993C3A56",
-  "notes": "Novità della 0.9:\n- File simili (dalla finestra Doppioni): foto ridimensionate, ricompresse, ruotate o poco ritagliate, con miniature.\n- Stesso brano in formati diversi (MP3, FLAC, M4A…), dai tag o dal nome e dalla durata."
+  "sha256": "EE83C17E29F82178864C236BA43A180D5286068601DD49ACB1A4A01112E8962A",
+  "notes": "Novità della 1.0 (le funzioni base di Total Commander):\n- Tasti come Total Commander: Shift+F6 rinomina, F2 aggiorna, Ctrl+M rinomina in blocco, Ctrl+Shift+D doppioni, Ctrl+D preferiti. F1 = elenco tasti.\n- Alt+F7 Cerca: per nome, testo dentro i file, data, dimensione.\n- F3 Visualizza, F4 Modifica.\n- Zip: Invio lo apre come cartella, Alt+F5 comprime, Alt+F6 estrae.\n- Ctrl+C / Ctrl+X / Ctrl+V e trascinamento anche con Esplora file.\n- Ins, Spazio, +, -, * per contrassegnare; scrivi le prime lettere per andare a un file.\n- Indietro/Avanti (Alt+frecce), cartelle preferite (stella), riapre le cartelle dell'ultima volta.\n- Copie lunghe in sottofondo con il pulsante Annulla."
 }
